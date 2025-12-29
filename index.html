@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+    body {
+      background-color: #fdd;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 'Trebuchet MS', sans-serif, sans-serif; font-size: small; font: bold;
+    }
+    h1 {
+      text-align: center;
+    }
+    form {
+      width: 50%;
+      margin: auto;
+    }
+    label {
+      display: inline-block;
+      width: 110px;
+      margin-bottom: 10px;
+    }
+    input, select, textarea {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <br>
+    <form>
+    <label>Roll Number :</label>
+    <input type="text"> <br>
+    <label>Student Name :</label>
+    <input type="text" placeholder="First Name"style="width: 70px;">
+    <span> - </span>
+    <input type="text" placeholder="Last Name" style="width: 70px;">
+   <label>Father Name :</label>
+   <input type="text">
+   <label>Date of birth :</label>
+<input type="text" placeholder="Day" style="width: 25px;">
+<span> - </span>
+<input type="text" placeholder="Month" style="width: 35px;">
+<span> - </span>
+<input type="text" placeholder="Year" style="width: 27px;">(DD-MM-YYYY)<br>
+<label>Mobile Number :</label>
+<input type="text" value="+92" style="width: 23px;">
+<span> - </span>
+<input type="text">
+<label>Email id :</label>
+<input type="email">
+<label>Password :</label>
+<input type="password">
+<label>Gender :</label>
+<input type="radio" name="Gender" value="Male">Male
+<input type="radio" name="Gender" value="Female">Female
+<br>
+ <label>Department :</label>
+    <input type="checkbox"> Med
+    <input type="checkbox"> IT
+    <input type="checkbox"> Eng
+    <input type="checkbox"> Mech
+    <label>Course :</label>
+    <select> <option>------- Select Current Course's -------</option> 
+    <option>Computer Science</option>
+    <option>Medical</option>
+    <option>Engineering</option>
+    <label>Student photo: </label>
+    <input type="file"> 
+    <label>City :</label>
+    <input type="text">
+    <label>Address :</label>
+   <textarea rows="3" cols="25"></textarea>
+   <center><input type="Submit" value="Register"</center>
